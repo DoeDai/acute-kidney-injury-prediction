@@ -1,0 +1,11 @@
+.git
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+training.csv
+test.csv
+aki.csv
+data/
